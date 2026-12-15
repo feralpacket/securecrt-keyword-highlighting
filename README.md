@@ -10,7 +10,7 @@ https://www.cisco.com/c/en/us/about/trust-center/resilient-infrastructure/featur
 ## New:
 
 ### 9.8 Beta
-New .ini file for the 9.8 beta.  It includes the file format change for the new version of SecureCRT and the addition of being able to set both the foreground and background colors.
+New .ini file for the 9.8 beta.  It includes the file format change for the new version of SecureCRT and the addition of being able to set both the foreground and background colors.  It can be placed in the usual location of %appdata% -> VanDyke -> Config-> Keywords directories.
 
 ### ECMAScript regular expression syntax
 The Terminal / Keyword Highlighting help section mentions, "The regular expressions should use ECMAScript syntax."
