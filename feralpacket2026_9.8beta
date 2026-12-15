@@ -105,6 +105,6 @@ Z:"Keyword List V3"=0000006a
  "(?#amber)(AMBER|ALT_GREEN_AMBER)",0000bfff,0000003d,0000007f,00000000
  "(?#logging - everything else)(%(\w*-)?\w*(-SP(-\w*)?)?-\d-\w*)",00ff66ff,0000002d,0000007f,00000000
  "(?#sh hardware led)(^(SWITCH|SYSTEM|MASTER|STATUS|STACK( POWER)?|POE|(RJ45|USB) CONSOLE|BEACON|(FANTRAY|PORT) STATUS):)",00ffffff,0000003d,0000007d,00fc6a34
-S:"List Name"=feralpacket2026_9.8
+S:"List Name"=feralpacket2026_9.8beta
 D:"Match Case"=00000000
 D:"Regex Line Mode"=00000001
